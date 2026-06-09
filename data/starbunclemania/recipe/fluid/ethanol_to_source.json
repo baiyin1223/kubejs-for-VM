@@ -1,0 +1,11 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "createdieselgenerators"
+        }
+    ],
+    "type": "starbunclemania:fluid_sourcelink",
+    "fluid": "createdieselgenerators:ethanol",
+    "mb_to_source_ratio": 2.0
+}

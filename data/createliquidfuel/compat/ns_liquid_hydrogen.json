@@ -1,0 +1,6 @@
+{
+  "fluid": "northstar:liquid_hydrogen",
+  "burnTime": 24,
+  "superHeat": true,
+  "amountConsumedPerTick": 1
+}

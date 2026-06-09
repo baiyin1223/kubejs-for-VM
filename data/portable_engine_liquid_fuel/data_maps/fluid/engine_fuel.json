@@ -1,0 +1,26 @@
+{
+    "replace": false,
+    "values": {
+        "createdieselgenerators:biodiesel": {
+            "burn_time": 20000
+        },
+        "createdieselgenerators:crude_oil": {
+            "burn_time": 20000
+        },
+        "createdieselgenerators:fuel": {
+            "burn_time": 20000
+        },
+        "createdieselgenerators:plant_oil": {
+            "burn_time": 20000
+        },
+        "northstar:biofuel": {
+            "burn_time": 20000
+        },
+        "northstar:carbon": {
+            "burn_time": 20000
+        },
+        "northstar:hydrogen": {
+            "burn_time": 20000
+        }
+    }
+}

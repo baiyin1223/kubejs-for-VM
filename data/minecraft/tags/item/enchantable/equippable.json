@@ -1,0 +1,23 @@
+{
+    "replace": false,
+    "values": [
+        "rainbowcompound:obsidianite_helmet",
+        "rainbowcompound:obsidianite_chestplate",
+        "rainbowcompound:obsidianite_leggings",
+        "rainbowcompound:obsidianite_boots",
+        "rainbowcompound:rainbow_helmet",
+        "rainbowcompound:rainbow_chestplate",
+        "rainbowcompound:rainbow_leggings",
+        "rainbowcompound:rainbow_boots",
+        "rainbowcompound:obsidianite_elytra",
+        "rainbowcompound:dynamic_elytra_rainbow",
+        "rainbowcompound:dynamic_elytra_radiance",
+        "rainbowcompound:dynamic_elytra_feather",
+        "rainbowcompound:dynamic_elytra_fire",
+        "rainbowcompound:dynamic_elytra_ice",
+        "rainbowcompound:dynamic_elytra_66ccff",
+        "rainbowcompound:dynamic_elytra_ender",
+        "rainbowcompound:dynamic_elytra_slime",
+        "rainbowcompound:dynamic_elytra_flandre"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+  "fluid": "createdieselgenerators:fuel",
+  "burnTime": 24,
+  "superHeat": false,
+  "amountConsumedPerTick": 1
+}

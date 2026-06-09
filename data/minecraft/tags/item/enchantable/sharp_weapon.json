@@ -1,0 +1,11 @@
+{
+    "replace": false,
+    "values": [
+        "rainbowcompound:obsidianite_sword",
+        "rainbowcompound:obsidianite_axe",
+        "rainbowcompound:rainbow_sword",
+        "rainbowcompound:rainbow_axe",
+        "rainbowcompound:obsidianite_knife",
+        "rainbowcompound:rainbow_knife"
+    ]
+}

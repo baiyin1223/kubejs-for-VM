@@ -1,0 +1,5 @@
+{
+    "type": "starbunclemania:fluid_sourcelink",
+    "fluid": "kubejs:magic_blood",
+    "mb_to_source_ratio": 5.0
+}

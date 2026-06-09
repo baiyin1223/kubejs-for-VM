@@ -1,0 +1,22 @@
+{
+    "values": {
+        "createdieselgenerators:diesel": {
+            "burn_time": 10000
+        },
+        "createdieselgenerators:ethanol": {
+            "burn_time": 10000
+        },
+        "createdieselgenerators:gasoline": {
+            "burn_time": 10000
+        },
+        "northstar:hydrocarbon": {
+            "burn_time": 10000
+        },
+        "northstar:liquid_hydrogen": {
+            "burn_time": 10000
+        },
+        "northstar:methane": {
+            "burn_time": 10000
+        }
+    }
+}

@@ -1,0 +1,149 @@
+{
+    "replace": false,
+    "values": {
+        "alexsmobs:grizzly_bear": {
+            "blood": 27
+        },
+        "alexsmobs:gazelle": {
+            "blood": 12
+        },
+        "alexsmobs:orca": {
+            "blood": 35
+        },
+        "alexsmobs:gorilla": {
+            "blood": 26
+        },
+        "alexsmobs:capuchin_monkey": {
+            "blood": 8
+        },
+        "alexsmobs:moose": {
+            "blood": 30
+        },
+        "alexsmobs:raccoon": {
+            "blood": 8
+        },
+        "alexsmobs:seal": {
+            "blood": 18
+        },
+        "alexsmobs:elephant": {
+            "blood": 35
+        },
+        "alexsmobs:snow_leopard": {
+            "blood": 17
+        },
+        "alexsmobs:platypus": {
+            "blood": 5
+        },
+        "alexsmobs:tasmanian_devil": {
+            "blood": 8
+        },
+        "alexsmobs:kangaroo": {
+            "blood": 23
+        },
+        "alexsmobs:cachalot_whale": {
+            "blood": 35
+        },
+        "alexsmobs:tiger": {
+            "blood": 27
+        },
+        "alexsmobs:maned_wolf": {
+            "blood": 12
+        },
+        "alexsmobs:anteater": {
+            "blood": 12
+        },
+        "alexsmobs:gelada_monkey": {
+            "blood": 12
+        },
+        "alexsmobs:jerboa": {
+            "blood": 3
+        },
+        "alexsmobs:rhinoceros": {
+            "blood": 35
+        },
+        "alexsmobs:sugar_glider": {
+            "blood": 3
+        },
+        "alexsmobs:skunk": {
+            "blood": 8
+        },
+        "alexsmobs:bison": {
+            "blood": 30
+        },
+        "alexsmobs:roadrunner": {
+            "blood": 5
+        },
+        "alexsmobs:hummingbird": {
+            "blood": 3
+        },
+        "alexsmobs:shoebill": {
+            "blood": 8
+        },
+        "alexsmobs:crow": {
+            "blood": 5
+        },
+        "alexsmobs:bald_eagle": {
+            "blood": 8
+        },
+        "alexsmobs:seagull": {
+            "blood": 5
+        },
+        "alexsmobs:toucan": {
+            "blood": 5
+        },
+        "alexsmobs:potoo": {
+            "blood": 3
+        },
+        "alexsmobs:blue_jay": {
+            "blood": 3
+        },
+        "alexsmobs:emu": {
+            "blood": 9
+        },
+        "alexsmobs:crocodile": {
+            "blood": 23
+        },
+        "alexsmobs:rattlesnake": {
+            "blood": 5
+        },
+        "alexsmobs:komodo_dragon": {
+            "blood": 18
+        },
+        "alexsmobs:alligator_snapping_turtle": {
+            "blood": 12
+        },
+        "alexsmobs:anaconda": {
+            "blood": 14
+        },
+        "alexsmobs:caiman": {
+            "blood": 9
+        },
+        "alexsmobs:terrapin": {
+            "blood": 3
+        },
+        "alexsmobs:rain_frog": {
+            "blood": 3
+        },
+        "alexsmobs:hammerhead_shark": {
+            "blood": 23
+        },
+        "alexsmobs:blobfish": {
+            "blood": 3
+        },
+        "alexsmobs:frilled_shark": {
+            "blood": 12
+        },
+        "alexsmobs:catfish": {
+            "blood": 5
+        },
+        "alexsmobs:devils_hole_pupfish": {
+            "blood": 3
+        },
+        "alexsmobs:flying_fish": {
+            "blood": 3
+        },
+        "alexsmobs:mudskipper": {
+            "blood": 3
+        }
+    }
+}

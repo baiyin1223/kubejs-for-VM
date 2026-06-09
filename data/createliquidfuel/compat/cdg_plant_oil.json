@@ -1,0 +1,6 @@
+{
+  "fluid": "createdieselgenerators:plant_oil",
+  "burnTime": 24,
+  "superHeat": false,
+  "amountConsumedPerTick": 1
+}

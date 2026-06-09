@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id":"aether:slider",
+      "required": false
+    }
+  ]
+}
